@@ -1,0 +1,284 @@
+{
+	"info": {
+		"_postman_id": "81828a1b-7b98-4d3e-9643-dd0a58e4acf3",
+		"name": "RB",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "54424052"
+	},
+	"item": [
+		{
+			"name": "Enrollment",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"scenario\": \"enrollment with age range 35 to 45\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://10.10.79.62:31647/api/resident/enrollment",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"62"
+					],
+					"port": "31647",
+					"path": [
+						"api",
+						"resident",
+						"enrollment"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"prompt\": \"enrollment with age range 35 to 45\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://10.10.79.62:31647/api/resident/build",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"62"
+					],
+					"port": "31647",
+					"path": [
+						"api",
+						"resident",
+						"build"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://10.10.79.62:31647/upc/packets/S113834237345020260430184512",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://10.10.79.62:31647/upc/packets/S113834237345020260430184512",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"62"
+					],
+					"port": "31647",
+					"path": [
+						"upc",
+						"packets",
+						"S113834237345020260430184512"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://10.10.79.27:31092/mou/create",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-Request-ID",
+						"value": "5ce91520-7388-493a-a242-5c6840851a21",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"uid\": \"999909030922\",\r\n  \"refId\": \"a9a31eaf-3755-46f5-9151-1904072702d0\",\r\n  \"sid\": \"S112321377108120260505190611\",\r\n  \"serviceRequestNumber\": \"S1123213771081\",\r\n  \"priority\": 999,\r\n  \"type\": \"U\",\r\n  \"subType\": \"DEMO\",\r\n  \"mode\": \"ONLINE\",\r\n  \"stage\": \"UPC_PUBLISHED\",\r\n  \"stageStatus\": \"InProcess\",\r\n  \"stageStatusDate\": \"2026-03-26T16:58:15\",\r\n  \"paymentDate\": \"2026-03-26T16:58:15\",\r\n  \"submissionCount\": 0,\r\n  \"isChild\": \"N\",\r\n  \"enrolmentCentre\": \"0000\",\r\n  \"source\": \"UC\",\r\n  \"isResumable\": 1,\r\n  \"canCancel\": 0,\r\n  \"uploadTime\": \"2026-03-26T16:58:15\",\r\n  \"isAssisted\": 0,\r\n  \"gpsLongitude\": \"0E-10\",\r\n  \"gpsLatitude\": \"0E-10\",\r\n  \"operatorId\": \"Sup_Salman\",\r\n  \"stationId\": \"45879\",\r\n  \"machineCode\": \"Dell Inc.7A1C8581-AFB3-73EE-0665-1722C43C94ED\",\r\n  \"agencyCode\": \"0000\",\r\n  \"registrarId\": \"000\",\r\n  \"updateBitIndicator\": \"00001010001001011001101000111111\",\r\n  \"paidAmount\": 0,\r\n  \"clientVersion\": \"3.3.4.2/10094-1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://10.10.79.27:31092/mou/create",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"27"
+					],
+					"port": "31092",
+					"path": [
+						"mou",
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://10.10.79.27:31092/rsms/stages",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-Request-ID",
+						"value": "5ce91520-7388-493a-a242-5c6840851a21",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"requestStage\": \"UPC_PUBLISHED\",\r\n  \"requestStageStatus\": \"Completed\",\r\n  \"sid\": \"S112868057536020260506103221\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://10.10.79.27:31092/rsms/stages",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"27"
+					],
+					"port": "31092",
+					"path": [
+						"rsms",
+						"stages"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://10.10.79.27:32223/readPacket/v4.1?refId=37ff57fc-668e-4fd5-9935-0455f470874c",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-Request-Id",
+						"value": "5ce91520-7388-493a-a242-5c6840851a21",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://10.10.79.27:32223/readPacket/v4.1?refId=37ff57fc-668e-4fd5-9935-0455f470874c",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"27"
+					],
+					"port": "32223",
+					"path": [
+						"readPacket",
+						"v4.1"
+					],
+					"query": [
+						{
+							"key": "refId",
+							"value": "37ff57fc-668e-4fd5-9935-0455f470874c"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": " http://10.10.79.62:30802/packet/?refId=d8360e1c-9891-4ef1-a405-71d97fbddd8c",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://10.10.79.62:30802/packet/?refId=d8360e1c-9891-4ef1-a405-71d97fbddd8c",
+					"protocol": "http",
+					"host": [
+						"10",
+						"10",
+						"79",
+						"62"
+					],
+					"port": "30802",
+					"path": [
+						"packet",
+						""
+					],
+					"query": [
+						{
+							"key": "refId",
+							"value": "d8360e1c-9891-4ef1-a405-71d97fbddd8c"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:9091/api/db/request-tracker/e4a2857f-536f-455c-829f-93c59b655535",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "refId",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:9091/api/db/request-tracker/e4a2857f-536f-455c-829f-93c59b655535",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9091",
+					"path": [
+						"api",
+						"db",
+						"request-tracker",
+						"e4a2857f-536f-455c-829f-93c59b655535"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
